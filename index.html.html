@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0d5570">
+<title>MARUAH LAUNDRY | Makkah</title>
+<style>
+:root{--navy:#0b3448;--blue:#087e9b;--aqua:#dff7f7;--ink:#173443;--muted:#607782;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#f6fbfc;line-height:1.6}
+header{background:linear-gradient(120deg,#082f43,#087e9b);color:white;padding:18px 6%;display:flex;align-items:center;justify-content:space-between;gap:16px;position:sticky;top:0;z-index:5;box-shadow:0 5px 20px #092f4325}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:1.2px;font-size:18px}.logo{width:42px;height:42px;border:2px solid #b9f4f0;border-radius:14px;display:grid;place-items:center;font-size:23px}
+nav{display:flex;gap:17px;align-items:center}nav a{color:white;text-decoration:none;font-size:14px;font-weight:600}.lang{background:#fff;color:var(--navy);border:0;border-radius:20px;padding:9px 12px;font-weight:700;cursor:pointer}
+.hero{padding:76px 7% 72px;background:radial-gradient(circle at 80% 20%,#b5f1ec 0,transparent 26%),linear-gradient(135deg,#e9fbfb,#f7fcff);display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:35px}
+.eyebrow{color:var(--blue);font-weight:800;letter-spacing:2px;font-size:12px}.hero h1{font-size:clamp(38px,6vw,66px);line-height:1.08;margin:12px 0;color:var(--navy)}.hero p{font-size:18px;color:#496570;max-width:560px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;padding:13px 21px;border-radius:30px;text-decoration:none;font-weight:700}.primary{background:#087e9b;color:white;box-shadow:0 8px 20px #087e9b35}.secondary{border:1px solid #9bcbd2;color:var(--navy);background:white}
+.visual{min-height:310px;border-radius:30px;background:linear-gradient(145deg,#0b526a,#0a9aab);display:grid;place-items:center;box-shadow:0 22px 50px #0a526a30;position:relative;overflow:hidden}.visual:before,.visual:after{content:"";position:absolute;border:1px solid #ffffff35;border-radius:50%;width:260px;height:260px}.visual:after{width:340px;height:340px}.washer{z-index:1;width:190px;height:220px;border-radius:24px;background:#f9ffff;box-shadow:0 20px 35px #06384a55;padding:17px}.washer-top{height:25px;border-bottom:1px solid #d7e9eb;color:#47717c;font-size:10px;letter-spacing:2px}.door{width:128px;height:128px;border:10px solid #d7eef0;border-radius:50%;margin:16px auto;background:radial-gradient(circle at 35% 30%,#c8fbf3,#43a9b5 65%,#176078 68%);box-shadow:inset 0 0 0 5px white}
+section{padding:62px 7%}.section-title{text-align:center;margin:0 auto 30px;max-width:650px}.section-title h2{font-size:32px;color:var(--navy);margin:0 0 8px}.section-title p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;padding:25px;border-radius:20px;border:1px solid #e2eff1;box-shadow:0 8px 24px #0a526a08}.card .ico{font-size:29px}.card h3{color:var(--navy);margin:9px 0 5px}.card p{color:var(--muted);margin:0}
+.about{background:#eaf8f8}.about-inner{max-width:900px;margin:auto;text-align:center}.about-inner h2{font-size:31px;color:var(--navy)}.contact{background:linear-gradient(120deg,#0b3448,#087e9b);color:white;text-align:center}.contact h2{font-size:32px;margin:0}.contact p{color:#d9f3f4}.contact .btn{background:white;color:#0b526a;margin:8px}
+footer{padding:22px 7%;text-align:center;color:#6d858e;font-size:13px}
+[dir=rtl] body,[dir=rtl] .hero{text-align:right}[dir=rtl] nav{flex-direction:row-reverse}
+@media(max-width:760px){header{padding:14px 5%;flex-wrap:wrap}nav{order:3;width:100%;justify-content:center;gap:13px}nav a{font-size:12px}.hero{grid-template-columns:1fr;padding:55px 6%}.visual{min-height:260px}.cards{grid-template-columns:1fr}section{padding:48px 6%}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><span class="logo">✦</span><span>MARUAH LAUNDRY</span></div>
+  <nav><a href="#services" data-en="Services" data-ar="الخدمات" data-bn="সার্ভিস">Services</a><a href="#about" data-en="About" data-ar="من نحن" data-bn="আমাদের সম্পর্কে">About</a><a href="#contact" data-en="Contact" data-ar="اتصل بنا" data-bn="যোগাযোগ">Contact</a><button class="lang" id="langBtn" type="button">العربية</button></nav>
+</header>
+<main>
+<section class="hero">
+ <div>
+  <div class="eyebrow" data-en="FRESH • CLEAN • CARE" data-ar="انتعاش • نظافة • عناية" data-bn="সতেজ • পরিষ্কার • যত্ন">FRESH • CLEAN • CARE</div>
+  <h1 data-en="Laundry care made easy." data-ar="العناية بملابسك أصبحت أسهل." data-bn="লন্ড্রি এখন আরও সহজ।">Laundry care made easy.</h1>
+  <p data-en="Welcome to MARUAH LAUNDRY in Al Aziziyah, Makkah. Contact us on WhatsApp to ask about our laundry service and arrange your order." data-ar="مرحباً بكم في مغسلة MARUAH في العزيزية، مكة المكرمة. تواصلوا معنا عبر واتساب للاستفسار عن خدمات الغسيل وترتيب طلبكم." data-bn="মক্কার আজিজিয়ায় MARUAH LAUNDRY-তে স্বাগতম। লন্ড্রি সার্ভিস সম্পর্কে জানতে এবং অর্ডার করতে WhatsApp-এ যোগাযোগ করুন।">Welcome to MARUAH LAUNDRY in Al Aziziyah, Makkah. Contact us on WhatsApp to ask about our laundry service and arrange your order.</p>
+  <div class="actions"><a class="btn primary" href="https://wa.me/966540952730" target="_blank" rel="noopener" data-en="Chat on WhatsApp" data-ar="تواصل عبر واتساب" data-bn="WhatsApp-এ যোগাযোগ">Chat on WhatsApp</a><a class="btn secondary" href="https://maps.google.com/?q=Al+Aziziyah,+Makkah,+Saudi+Arabia" target="_blank" rel="noopener" data-en="View location" data-ar="عرض الموقع" data-bn="লোকেশন দেখুন">View location</a></div>
+ </div>
+ <div class="visual" aria-label="Laundry washing machine illustration"><div class="washer"><div class="washer-top">MARUAH • CLEAN CARE</div><div class="door"></div></div></div>
+</section>
+<section id="services">
+ <div class="section-title"><h2 data-en="Our laundry services" data-ar="خدمات المغسلة" data-bn="আমাদের লন্ড্রি সার্ভিস">Our laundry services</h2><p data-en="Get in touch to confirm available services and prices." data-ar="تواصلوا معنا للتأكد من الخدمات المتاحة والأسعار." data-bn="সার্ভিস ও মূল্য জানতে আমাদের সঙ্গে যোগাযোগ করুন।">Get in touch to confirm available services and prices.</p></div>
+ <div class="cards">
+  <article class="card"><div class="ico">👕</div><h3 data-en="Clothes washing" data-ar="غسيل الملابس" data-bn="কাপড় ধোয়া">Clothes washing</h3><p data-en="Everyday laundry care for your clothes." data-ar="عناية يومية ونظافة لملابسكم." data-bn="আপনার প্রতিদিনের কাপড়ের যত্নসহকারে ধোয়া।">Everyday laundry care for your clothes.</p></article>
+  <article class="card"><div class="ico">🫧</div><h3 data-en="Fresh & clean care" data-ar="نظافة وانتعاش" data-bn="পরিষ্কার ও সতেজ যত্ন">Fresh & clean care</h3><p data-en="A clean, fresh feel for your laundry." data-ar="ملابس نظيفة ومنتعشة." data-bn="কাপড়ে পরিচ্ছন্ন ও সতেজ অনুভূতি।">A clean, fresh feel for your laundry.</p></article>
+  <article class="card"><div class="ico">📲</div><h3 data-en="WhatsApp orders" data-ar="الطلبات عبر واتساب" data-bn="WhatsApp অর্ডার">WhatsApp orders</h3><p data-en="Message us to ask questions and arrange your order." data-ar="راسلونا للاستفسار وترتيب طلبكم." data-bn="প্রশ্ন করতে ও অর্ডার ঠিক করতে আমাদের মেসেজ করুন।">Message us to ask questions and arrange your order.</p></article>
+ </div>
+</section>
+<section class="about" id="about"><div class="about-inner"><h2 data-en="Your local laundry in Makkah" data-ar="مغسلتكم المحلية في مكة" data-bn="মক্কায় আপনার কাছের লন্ড্রি">Your local laundry in Makkah</h2><p data-en="MARUAH LAUNDRY is located in Al Aziziyah, Makkah, Saudi Arabia. We are happy to hear from you. Send us a WhatsApp message for service details, prices and order arrangements." data-ar="تقع مغسلة MARUAH في العزيزية، مكة المكرمة، المملكة العربية السعودية. يسعدنا تواصلكم معنا عبر واتساب لمعرفة تفاصيل الخدمة والأسعار وترتيب الطلب." data-bn="MARUAH LAUNDRY সৌদি আরবের মক্কার আজিজিয়ায় অবস্থিত। সার্ভিসের বিস্তারিত, মূল্য এবং অর্ডারের ব্যবস্থা জানতে WhatsApp-এ আমাদের মেসেজ করুন।">MARUAH LAUNDRY is located in Al Aziziyah, Makkah, Saudi Arabia. We are happy to hear from you. Send us a WhatsApp message for service details, prices and order arrangements.</p></div></section>
+<section class="contact" id="contact"><h2 data-en="Need laundry service?" data-ar="هل تحتاجون إلى خدمة غسيل؟" data-bn="লন্ড্রি সার্ভিস লাগবে?">Need laundry service?</h2><p data-en="Contact MARUAH LAUNDRY today." data-ar="تواصلوا مع مغسلة MARUAH اليوم." data-bn="আজই MARUAH LAUNDRY-তে যোগাযোগ করুন।">Contact MARUAH LAUNDRY today.</p><a class="btn" href="https://wa.me/966540952730" target="_blank" rel="noopener">WhatsApp: 0540952730</a><p>Al Aziziyah, Makkah, Saudi Arabia</p></section>
+</main>
+<footer>© <span id="year"></span> MARUAH LAUNDRY · Makkah, Saudi Arabia</footer>
+<script>
+const langs=['en','ar','bn'];let current=0;
+const btn=document.getElementById('langBtn');
+function setLang(lang){document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';document.querySelectorAll('[data-en]').forEach(el=>{el.textContent=el.dataset[lang]||el.dataset.en});btn.textContent=lang==='en'?'العربية':lang==='ar'?'বাংলা':'English';current=langs.indexOf(lang)}
+btn.addEventListener('click',()=>setLang(langs[(current+1)%langs.length]));
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
